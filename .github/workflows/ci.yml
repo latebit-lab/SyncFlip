@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host tests (gcc, C99, -Werror)
+        run: make -C test
+      - name: Host tests (clang)
+        run: make -C test clean test CC=clang
+      - name: CMake library build
+        run: cmake -S . -B build && cmake --build build

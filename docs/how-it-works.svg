@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- SyncFlip in one picture: a trick is placed by its own time (time_ms), not by when its notification arrives. Loops every 6 s. -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#d9955f"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="378" rx="14" fill="#1c1c1c" stroke="#333"/>
+
+  <text x="32" y="44" fill="#eee" font-size="20" font-weight="700">SyncFlip in one picture</text>
+  <text x="32" y="68" fill="#aaa" font-size="13">Every event carries the moment it happened on the tracker clock. The app places it by that time, never by when it arrived.</text>
+
+  <!-- Tracker lane -->
+  <text x="32" y="136" fill="#d9955f" font-size="12" font-weight="700" letter-spacing="1.5">TRACKER</text>
+  <text x="32" y="153" fill="#888" font-size="11">clock: time_ms</text>
+  <line x1="170" y1="150" x2="920" y2="150" stroke="#555" stroke-width="2"/>
+  <g fill="#666" font-size="10" text-anchor="middle">
+    <line x1="280" y1="146" x2="280" y2="154" stroke="#666"/><text x="280" y="168">0</text>
+    <line x1="500" y1="146" x2="500" y2="154" stroke="#666"/><text x="500" y="168">+1 s</text>
+    <line x1="720" y1="146" x2="720" y2="154" stroke="#666"/><text x="720" y="168">+2 s</text>
+  </g>
+
+  <!-- Skateboard: rolls in, pops, flips, lands -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+      keyTimes="0;0.15;0.22;0.30;0.48;1" values="170 132;262 132;282 112;302 132;400 132;400 132"/>
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.40;0.48;1" values="0;1;1;0;0"/>
+    <g>
+      <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite"
+        keyTimes="0;0.15;0.21;0.27;1" values="1 1;1 1;1 -1;1 1;1 1" additive="sum"/>
+      <rect x="-24" y="-4" width="48" height="7" rx="3.5" fill="#d9955f"/>
+      <circle cx="-14" cy="7" r="3.2" fill="#eee"/>
+      <circle cx="14" cy="7" r="3.2" fill="#eee"/>
+    </g>
+  </g>
+
+  <!-- Pop marker -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.16;0.18;0.95;1" values="0;0;1;1;0"/>
+    <circle cx="280" cy="150" r="6" fill="#d9955f"/>
+    <circle cx="280" cy="150" r="6" fill="none" stroke="#d9955f" stroke-width="2">
+      <animate attributeName="r" dur="6s" repeatCount="indefinite" keyTimes="0;0.17;0.27;1" values="6;6;22;22"/>
+      <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.17;0.27;1" values="0;1;0;0"/>
+    </circle>
+    <text x="280" y="80" fill="#eee" font-size="12" text-anchor="middle" font-weight="600">pop</text>
+    <text x="280" y="96" fill="#d9955f" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">time_ms = 5 409 360</text>
+  </g>
+
+  <!-- Detection delay -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.30;0.31;0.95;1" values="0;0;1;1;0"/>
+    <rect x="286" y="146" height="8" rx="4" fill="#d9a520" opacity="0.6" width="0">
+      <animate attributeName="width" dur="6s" repeatCount="indefinite" keyTimes="0;0.31;0.50;1" values="0;0;194;194"/>
+    </rect>
+    <text x="383" y="186" fill="#d9a520" font-size="11" text-anchor="middle">landing + classifier: detecting…</text>
+  </g>
+
+  <!-- BLE notification -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.50;0.51;0.63;0.66;1" values="0;0;1;1;0;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+      keyTimes="0;0.51;0.63;1" values="480 150;480 150;505 288;505 288"/>
+    <rect x="-46" y="-13" width="92" height="26" rx="13" fill="#2b2b2b" stroke="#d9955f"/>
+    <text x="0" y="4" fill="#eee" font-size="11" text-anchor="middle" font-weight="600">TRICK · 26 B</text>
+  </g>
+  <text x="560" y="222" fill="#888" font-size="11" opacity="0">BLE notify
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.51;0.53;0.95;1" values="0;0;1;1;0"/>
+  </text>
+
+  <!-- Phone lane: video frames -->
+  <text x="32" y="286" fill="#d9955f" font-size="12" font-weight="700" letter-spacing="1.5">PHONE</text>
+  <text x="32" y="303" fill="#888" font-size="11">video frames</text>
+  <rect x="170" y="276" width="750" height="34" rx="4" fill="#262626" stroke="#3a3a3a"/>
+  <g fill="#333">
+    <rect x="176" y="282" width="16" height="22" rx="2"/><rect x="198" y="282" width="16" height="22" rx="2"/><rect x="220" y="282" width="16" height="22" rx="2"/>
+    <rect x="242" y="282" width="16" height="22" rx="2"/><rect x="264" y="282" width="16" height="22" rx="2"/><rect x="286" y="282" width="16" height="22" rx="2"/>
+    <rect x="308" y="282" width="16" height="22" rx="2"/><rect x="330" y="282" width="16" height="22" rx="2"/><rect x="352" y="282" width="16" height="22" rx="2"/>
+    <rect x="374" y="282" width="16" height="22" rx="2"/><rect x="396" y="282" width="16" height="22" rx="2"/><rect x="418" y="282" width="16" height="22" rx="2"/>
+    <rect x="440" y="282" width="16" height="22" rx="2"/><rect x="462" y="282" width="16" height="22" rx="2"/><rect x="484" y="282" width="16" height="22" rx="2"/>
+    <rect x="506" y="282" width="16" height="22" rx="2"/><rect x="528" y="282" width="16" height="22" rx="2"/><rect x="550" y="282" width="16" height="22" rx="2"/>
+    <rect x="572" y="282" width="16" height="22" rx="2"/><rect x="594" y="282" width="16" height="22" rx="2"/><rect x="616" y="282" width="16" height="22" rx="2"/>
+    <rect x="638" y="282" width="16" height="22" rx="2"/><rect x="660" y="282" width="16" height="22" rx="2"/><rect x="682" y="282" width="16" height="22" rx="2"/>
+    <rect x="704" y="282" width="16" height="22" rx="2"/><rect x="726" y="282" width="16" height="22" rx="2"/><rect x="748" y="282" width="16" height="22" rx="2"/>
+    <rect x="770" y="282" width="16" height="22" rx="2"/><rect x="792" y="282" width="16" height="22" rx="2"/><rect x="814" y="282" width="16" height="22" rx="2"/>
+    <rect x="836" y="282" width="16" height="22" rx="2"/><rect x="858" y="282" width="16" height="22" rx="2"/><rect x="880" y="282" width="16" height="22" rx="2"/>
+    <rect x="902" y="282" width="12" height="22" rx="2"/>
+  </g>
+
+  <!-- Arrival marker -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.63;0.64;0.95;1" values="0;0;1;1;0"/>
+    <line x1="505" y1="270" x2="505" y2="316" stroke="#888" stroke-dasharray="3 3"/>
+    <text x="505" y="332" fill="#888" font-size="11" text-anchor="middle">arrived here (≈ +1 s): ignored</text>
+  </g>
+
+  <!-- Placement guide: tracker time -> phone time -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.68;0.70;0.95;1" values="0;0;1;1;0"/>
+    <line x1="280" y1="158" x2="280" y2="268" stroke="#d9955f" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+    <text x="290" y="222" fill="#d9955f" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">time_ms − offset</text>
+  </g>
+
+  <!-- Trick label on the video -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.64;0.66;0.95;1" values="0;0;1;1;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+      keyTimes="0;0.70;0.82;1" values="505 0;505 0;280 0;280 0"/>
+    <rect x="-40" y="248" width="80" height="22" rx="11" fill="#d9955f"/>
+    <text x="0" y="263" fill="#1c1c1c" font-size="12" text-anchor="middle" font-weight="700">KICKFLIP</text>
+  </g>
+  <text x="280" y="332" fill="#3aa65c" font-size="11" text-anchor="middle" font-weight="600" opacity="0">placed on the frame of the pop ✓
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.82;0.84;0.95;1" values="0;0;1;1;0"/>
+  </text>
+
+  <text x="32" y="362" fill="#777" font-size="11">offset = tracker clock − phone clock, measured by reading the Clock characteristic (Time sync). Detection delay and BLE latency do not matter.</text>
+</svg>

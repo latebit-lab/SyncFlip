@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- The 26-byte SyncFlip event (Events notification), with the example frame from the spec. -->
+  <rect x="1" y="1" width="958" height="390" rx="14" fill="#1c1c1c" stroke="#333"/>
+  <text x="32" y="42" fill="#eee" font-size="20" font-weight="700">Event frame · 26 bytes · little-endian</text>
+  <text x="32" y="66" fill="#aaa" font-size="13">One Events notification = one frame. Example: a sketchy kickflip, 3rd trick of line 7, with its motion stats.</text>
+  <text x="65.0" y="98" fill="#666" font-size="10" text-anchor="middle">0</text>
+  <rect x="35" y="106" width="60" height="38" rx="5" fill="#7a8ba8" fill-opacity="0.18" stroke="#7a8ba8" stroke-opacity="0.7"/>
+  <text x="65.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">03</text>
+  <text x="127.0" y="98" fill="#666" font-size="10" text-anchor="middle">1</text>
+  <rect x="97" y="106" width="60" height="38" rx="5" fill="#7a8ba8" fill-opacity="0.18" stroke="#7a8ba8" stroke-opacity="0.7"/>
+  <text x="127.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
+  <text x="189.0" y="98" fill="#666" font-size="10" text-anchor="middle">2</text>
+  <rect x="159" y="106" width="60" height="38" rx="5" fill="#7a8ba8" fill-opacity="0.18" stroke="#7a8ba8" stroke-opacity="0.7"/>
+  <text x="189.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">34</text>
+  <text x="251.0" y="98" fill="#666" font-size="10" text-anchor="middle">3</text>
+  <rect x="221" y="106" width="60" height="38" rx="5" fill="#7a8ba8" fill-opacity="0.18" stroke="#7a8ba8" stroke-opacity="0.7"/>
+  <text x="251.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">12</text>
+  <text x="313.0" y="98" fill="#666" font-size="10" text-anchor="middle">4</text>
+  <rect x="283" y="106" width="60" height="38" rx="5" fill="#5f9ea0" fill-opacity="0.18" stroke="#5f9ea0" stroke-opacity="0.7"/>
+  <text x="313.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">07</text>
+  <text x="375.0" y="98" fill="#666" font-size="10" text-anchor="middle">5</text>
+  <rect x="345" y="106" width="60" height="38" rx="5" fill="#5f9ea0" fill-opacity="0.18" stroke="#5f9ea0" stroke-opacity="0.7"/>
+  <text x="375.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">00</text>
+  <text x="437.0" y="98" fill="#666" font-size="10" text-anchor="middle">6</text>
+  <rect x="407" y="106" width="60" height="38" rx="5" fill="#5f9ea0" fill-opacity="0.18" stroke="#5f9ea0" stroke-opacity="0.7"/>
+  <text x="437.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
+  <text x="499.0" y="98" fill="#666" font-size="10" text-anchor="middle">7</text>
+  <rect x="469" y="106" width="60" height="38" rx="5" fill="#5f9ea0" fill-opacity="0.18" stroke="#5f9ea0" stroke-opacity="0.7"/>
+  <text x="499.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">05</text>
+  <text x="561.0" y="98" fill="#666" font-size="10" text-anchor="middle">8</text>
+  <rect x="531" y="106" width="60" height="38" rx="5" fill="#d9955f" fill-opacity="0.18" stroke="#d9955f" stroke-opacity="0.7"/>
+  <text x="561.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">50</text>
+  <text x="623.0" y="98" fill="#666" font-size="10" text-anchor="middle">9</text>
+  <rect x="593" y="106" width="60" height="38" rx="5" fill="#d9955f" fill-opacity="0.18" stroke="#d9955f" stroke-opacity="0.7"/>
+  <text x="623.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">8a</text>
+  <text x="685.0" y="98" fill="#666" font-size="10" text-anchor="middle">10</text>
+  <rect x="655" y="106" width="60" height="38" rx="5" fill="#d9955f" fill-opacity="0.18" stroke="#d9955f" stroke-opacity="0.7"/>
+  <text x="685.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">52</text>
+  <text x="747.0" y="98" fill="#666" font-size="10" text-anchor="middle">11</text>
+  <rect x="717" y="106" width="60" height="38" rx="5" fill="#d9955f" fill-opacity="0.18" stroke="#d9955f" stroke-opacity="0.7"/>
+  <text x="747.0" y="130" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">00</text>
+  <path d="M38 150 v6 H92 v-6" fill="none" stroke="#7a8ba8" stroke-width="1.5"/>
+  <text x="65.0" y="172" fill="#7a8ba8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">version</text>
+  <text x="65.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">3</text>
+  <path d="M100 150 v6 H154 v-6" fill="none" stroke="#7a8ba8" stroke-width="1.5"/>
+  <text x="127.0" y="172" fill="#7a8ba8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">type</text>
+  <text x="127.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">TRICK</text>
+  <path d="M162 150 v6 H278 v-6" fill="none" stroke="#7a8ba8" stroke-width="1.5"/>
+  <text x="220.0" y="172" fill="#7a8ba8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">seq</text>
+  <text x="220.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">0x1234</text>
+  <path d="M286 150 v6 H402 v-6" fill="none" stroke="#5f9ea0" stroke-width="1.5"/>
+  <text x="344.0" y="172" fill="#5f9ea0" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">line_id</text>
+  <text x="344.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">7</text>
+  <path d="M410 150 v6 H464 v-6" fill="none" stroke="#5f9ea0" stroke-width="1.5"/>
+  <text x="437.0" y="172" fill="#5f9ea0" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">index</text>
+  <text x="437.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">2 (3rd)</text>
+  <path d="M472 150 v6 H526 v-6" fill="none" stroke="#5f9ea0" stroke-width="1.5"/>
+  <text x="499.0" y="172" fill="#5f9ea0" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">count</text>
+  <text x="499.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">5</text>
+  <path d="M534 150 v6 H774 v-6" fill="none" stroke="#d9955f" stroke-width="1.5"/>
+  <text x="654.0" y="172" fill="#d9955f" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">time_ms</text>
+  <text x="654.0" y="188" fill="#bbb" font-size="11" text-anchor="middle">5 409 360 ms</text>
+  <text x="65.0" y="232" fill="#666" font-size="10" text-anchor="middle">12</text>
+  <rect x="35" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="65.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
+  <text x="127.0" y="232" fill="#666" font-size="10" text-anchor="middle">13</text>
+  <rect x="97" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="127.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">00</text>
+  <text x="189.0" y="232" fill="#666" font-size="10" text-anchor="middle">14</text>
+  <rect x="159" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="189.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">58</text>
+  <text x="251.0" y="232" fill="#666" font-size="10" text-anchor="middle">15</text>
+  <rect x="221" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="251.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
+  <text x="313.0" y="232" fill="#666" font-size="10" text-anchor="middle">16</text>
+  <rect x="283" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="313.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">00</text>
+  <text x="375.0" y="232" fill="#666" font-size="10" text-anchor="middle">17</text>
+  <rect x="345" y="240" width="60" height="38" rx="5" fill="#3aa65c" fill-opacity="0.18" stroke="#3aa65c" stroke-opacity="0.7"/>
+  <text x="375.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">00</text>
+  <text x="437.0" y="232" fill="#666" font-size="10" text-anchor="middle">18</text>
+  <rect x="407" y="240" width="60" height="38" rx="5" fill="#d9a520" fill-opacity="0.18" stroke="#d9a520" stroke-opacity="0.7"/>
+  <text x="437.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">04</text>
+  <text x="499.0" y="232" fill="#666" font-size="10" text-anchor="middle">19</text>
+  <rect x="469" y="240" width="60" height="38" rx="5" fill="#d9a520" fill-opacity="0.18" stroke="#d9a520" stroke-opacity="0.7"/>
+  <text x="499.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">01</text>
+  <text x="561.0" y="232" fill="#666" font-size="10" text-anchor="middle">20</text>
+  <rect x="531" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="561.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">d0</text>
+  <text x="623.0" y="232" fill="#666" font-size="10" text-anchor="middle">21</text>
+  <rect x="593" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="623.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">07</text>
+  <text x="685.0" y="232" fill="#666" font-size="10" text-anchor="middle">22</text>
+  <rect x="655" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="685.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">34</text>
+  <text x="747.0" y="232" fill="#666" font-size="10" text-anchor="middle">23</text>
+  <rect x="717" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="747.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">72</text>
+  <text x="809.0" y="232" fill="#666" font-size="10" text-anchor="middle">24</text>
+  <rect x="779" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="809.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ae</text>
+  <text x="871.0" y="232" fill="#666" font-size="10" text-anchor="middle">25</text>
+  <rect x="841" y="240" width="60" height="38" rx="5" fill="#9b72cf" fill-opacity="0.18" stroke="#9b72cf" stroke-opacity="0.7"/>
+  <text x="871.0" y="264" fill="#eee" font-size="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">01</text>
+  <path d="M38 284 v6 H154 v-6" fill="none" stroke="#3aa65c" stroke-width="1.5"/>
+  <text x="96.0" y="306" fill="#3aa65c" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">trick_id</text>
+  <text x="96.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">2 = kickflip</text>
+  <path d="M162 284 v6 H216 v-6" fill="none" stroke="#3aa65c" stroke-width="1.5"/>
+  <text x="189.0" y="306" fill="#3aa65c" font-size="10" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">confidence</text>
+  <text x="189.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">88 %</text>
+  <path d="M224 284 v6 H278 v-6" fill="none" stroke="#3aa65c" stroke-width="1.5"/>
+  <text x="251.0" y="306" fill="#3aa65c" font-size="10" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">quality</text>
+  <text x="251.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">sketchy</text>
+  <path d="M286 284 v6 H402 v-6" fill="none" stroke="#3aa65c" stroke-width="1.5"/>
+  <text x="344.0" y="306" fill="#3aa65c" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">duration_ms</text>
+  <text x="344.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">0 = instant</text>
+  <path d="M410 284 v6 H464 v-6" fill="none" stroke="#d9a520" stroke-width="1.5"/>
+  <text x="437.0" y="306" fill="#d9a520" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">flags</text>
+  <text x="437.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">ROT_MAX</text>
+  <path d="M472 284 v6 H526 v-6" fill="none" stroke="#d9a520" stroke-width="1.5"/>
+  <text x="499.0" y="306" fill="#d9a520" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">combo</text>
+  <text x="499.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">1</text>
+  <path d="M534 284 v6 H650 v-6" fill="none" stroke="#9b72cf" stroke-width="1.5"/>
+  <text x="592.0" y="306" fill="#9b72cf" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">rot_dps</text>
+  <text x="592.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">≥ 2000 °/s</text>
+  <path d="M658 284 v6 H712 v-6" fill="none" stroke="#9b72cf" stroke-width="1.5"/>
+  <text x="685.0" y="306" fill="#9b72cf" font-size="10" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">pop_g10</text>
+  <text x="685.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">5.2 g</text>
+  <path d="M720 284 v6 H774 v-6" fill="none" stroke="#9b72cf" stroke-width="1.5"/>
+  <text x="747.0" y="306" fill="#9b72cf" font-size="10" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">land_g10</text>
+  <text x="747.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">11.4 g</text>
+  <path d="M782 284 v6 H898 v-6" fill="none" stroke="#9b72cf" stroke-width="1.5"/>
+  <text x="840.0" y="306" fill="#9b72cf" font-size="11.5" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">air_ms</text>
+  <text x="840.0" y="322" fill="#bbb" font-size="11" text-anchor="middle">430 ms</text>
+  <rect x="34" y="358" width="12" height="12" rx="3" fill="#7a8ba8"/>
+  <text x="52" y="368" fill="#aaa" font-size="11.5">header</text>
+  <rect x="154" y="358" width="12" height="12" rx="3" fill="#5f9ea0"/>
+  <text x="172" y="368" fill="#aaa" font-size="11.5">line</text>
+  <rect x="234" y="358" width="12" height="12" rx="3" fill="#d9955f"/>
+  <text x="252" y="368" fill="#aaa" font-size="11.5">when (tracker clock)</text>
+  <rect x="404" y="358" width="12" height="12" rx="3" fill="#3aa65c"/>
+  <text x="422" y="368" fill="#aaa" font-size="11.5">the trick</text>
+  <rect x="514" y="358" width="12" height="12" rx="3" fill="#d9a520"/>
+  <text x="532" y="368" fill="#aaa" font-size="11.5">flags · combo</text>
+  <rect x="654" y="358" width="12" height="12" rx="3" fill="#9b72cf"/>
+  <text x="672" y="368" fill="#aaa" font-size="11.5">motion stats (v3)</text>
+</svg>
