@@ -13,7 +13,7 @@ without the phone. Small binary frames, one GATT service, no pairing.
 [![Frame: 26 B LE](https://img.shields.io/badge/frame-26%20B%20little--endian-555.svg)](#event-frame)
 [![C99, no dependencies](https://img.shields.io/badge/C99-no%20dependencies-3aa65c.svg)](#using-the-c-library)
 [![ESP-IDF component](https://img.shields.io/badge/ESP--IDF-component-red.svg)](#using-the-c-library)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 <img src="docs/how-it-works.svg" alt="A kickflip is popped at time_ms on the tracker, detected about a second later, sent over BLE, and placed by the app on the video frame of the pop, not where the notification arrived" width="100%">
 
@@ -519,4 +519,5 @@ fixes.
 
 ## License
 
-SyncFlip is licensed under the [Apache License 2.0](LICENSE).
+SyncFlip is licensed under the [GNU General Public License v3.0](LICENSE).
+Software that links SyncFlip and is distributed (for example, firmware shipped on a device) must also be released under GPLv3, with its source code.

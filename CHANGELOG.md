@@ -13,3 +13,4 @@ First public release. Implements **SyncFlip protocol v3**:
 - Clock-based time sync, Control (`CAM_START` / `CAM_STOP`) and Status for the LINKED / CAM modes
 - Log framing for offline dumps (8-byte header + 32-byte records)
 - host tests; builds as an ESP-IDF component or a plain CMake library
+- licensed under GPLv3
