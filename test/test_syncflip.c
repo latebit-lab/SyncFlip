@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * Host test of the SyncFlip core (no ESP-IDF):  make -C test
  */
 

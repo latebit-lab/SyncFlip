@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip_log.h
  *
  * Trick log transfer: events the tracker recorded while no phone was

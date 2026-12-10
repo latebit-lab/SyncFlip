@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip_tricks.h
  *
  * The SyncFlip trick list: trick_id (index) -> name, instant or sustained,

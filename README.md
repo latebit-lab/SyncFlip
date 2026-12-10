@@ -519,5 +519,7 @@ fixes.
 
 ## License
 
+Copyright (C) 2026 Wiktor Bień (LateBit).
+
 SyncFlip is licensed under the [GNU General Public License v3.0](LICENSE).
 Software that links SyncFlip and is distributed (for example, firmware shipped on a device) must also be released under GPLv3, with its source code.

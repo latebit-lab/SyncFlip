@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip_control.h
  *
  * Tracker modes and the two characteristics that switch and show them:

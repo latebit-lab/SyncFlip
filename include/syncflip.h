@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip.h
  *
  * SyncFlip - the IMPO Tracker BLE protocol, version 3 - the contract between

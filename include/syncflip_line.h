@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip_line.h
  *
  * SyncFlip line rules: what a valid line of tricks is, and the combo

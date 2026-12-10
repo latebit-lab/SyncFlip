@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-only
+ * Copyright (C) 2026 Wiktor Bień (LateBit)
+ *
  * syncflip_event.c - Events frame, explicit little-endian (independent of the
  * CPU's byte order and of struct packing).
  */
